@@ -1,0 +1,48 @@
+body {
+font-family: Arial, sans-serif;
+background: #f4f4f4;
+margin: 0;
+padding: 0;
+}
+
+
+header {
+background: #2c7be5;
+color: white;
+text-align: center;
+padding: 20px;
+}
+
+
+.produits {
+display: flex;
+justify-content: space-around;
+margin: 20px;
+}
+
+
+.produit {
+background: white;
+padding: 15px;
+border-radius: 8px;
+width: 25%;
+text-align: center;
+}
+
+
+button {
+background: #28a745;
+color: white;
+border: none;
+padding: 10px;
+cursor: pointer;
+border-radius: 5px;
+}
+
+
+.panier {
+background: white;
+margin: 20px;
+padding: 15px;
+border-radius: 8px;
+}

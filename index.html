@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Ma Boutique</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+<header>
+<h1>🛒 Ma Boutique</h1>
+<p>Vente de riz, sel et sucre</p>
+</header>
+
+
+<section class="produits">
+<div class="produit">
+<h3>Riz</h3>
+<p>Prix : 21000 FCFA</p>
+<button onclick="ajouterAuPanier('Riz', 21000)">Ajouter au panier</button>
+</div>
+
+
+<div class="produit">
+<h3>Sel</h3>
+<p>Prix : 4000 FCFA</p>
+<button onclick="ajouterAuPanier('Sel', 4000)">Ajouter au panier</button>
+</div>
+
+
+<div class="produit">
+<h3>Sucre</h3>
+<p>Prix : 28500 FCFA</p>
+<button onclick="ajouterAuPanier('Sucre', 28500)">Ajouter au panier</button>
+</div>
+
+
+<div class="produit">
+<h3>Farine</h3>
+<p>Prix : 9000 FCFA</p>
+<button onclick="ajouterAuPanier('Farine', 9000)">Ajouter au panier</button>
+</div>
+
+
+<div class="produit">
+<h3>Trouteaux</h3>
+<p>Prix : 9000 FCFA</p>
+<button onclick="ajouterAuPanier('Trouteaux', 9000)">Ajouter au panier</button>
+</div>
+</section>
+
+
+<section class="panier">
+<h2>🧾 Panier</h2>
+<ul id="liste-panier"></ul>
+<p>Total : <span id="total">0</span> FCFA</p>
+<button onclick="commander()">Commander</button>
+</section>
+
+
+<script src="js/script.js"></script>
+</body>
+</html>
